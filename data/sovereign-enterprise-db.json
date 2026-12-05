@@ -1,0 +1,219 @@
+{
+  "users": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "email": "aminaseba534@gmail.com",
+      "full_name": "Platform Founder & CEO",
+      "password_salt": "95c05b221747dadb797817c97b19e12f",
+      "password_hash": "ec3bb5f1bcf4c0d6025fba3db9e61447577c19dbe45aff30f111c554d176f9d29b86ca2716ff11f25ecd93c29b665e7824dd4cfc8b02281487cddaf80440f362",
+      "privacy_pin_hash": null,
+      "privacy_pin_salt": null,
+      "created_at": "2026-11-25T11:31:19.282Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "email": "ceo@horizon-logistics.io",
+      "full_name": "Tariq Al-Rashid",
+      "password_salt": "5505150c2e482832132e7ff09ef9af0b",
+      "password_hash": "b774da63f22ac8e34dc29d7af20bf3745f33c7b2f9a8d1c8b974221e41e418beb2ecaa2f1fb9240d9c7b833e608c5cd77e2d5d46946b70c544168d96f93fa2b7",
+      "privacy_pin_hash": null,
+      "privacy_pin_salt": null,
+      "created_at": "2026-11-25T11:31:19.282Z"
+    }
+  ],
+  "organizations": [
+    {
+      "id": "11111111-1111-4111-8111-111111111101",
+      "owner_id": "00000000-0000-4000-8000-000000000001",
+      "name": "Sovereign Capital Holdings",
+      "industry": "Private Equity & FinTech",
+      "currency": "SAR",
+      "subscription_tier": "enterprise",
+      "is_active": true,
+      "created_at": "2026-11-25T11:31:19.282Z"
+    },
+    {
+      "id": "22222222-2222-4222-8222-222222222202",
+      "owner_id": "00000000-0000-4000-8000-000000000001",
+      "name": "Maghreb Industrial Group",
+      "industry": "Manufacturing & Energy",
+      "currency": "DZD",
+      "subscription_tier": "pro",
+      "is_active": true,
+      "created_at": "2026-11-25T11:31:19.282Z"
+    },
+    {
+      "id": "33333333-3333-4333-8333-333333333303",
+      "owner_id": "00000000-0000-4000-8000-000000000002",
+      "name": "Horizon Logistics MENA",
+      "industry": "Supply Chain & Freight",
+      "currency": "USD",
+      "subscription_tier": "pro",
+      "is_active": true,
+      "created_at": "2026-11-25T11:31:19.282Z"
+    }
+  ],
+  "financial_snapshots": [
+    {
+      "id": "s-101",
+      "org_id": "11111111-1111-4111-8111-111111111101",
+      "liquidity": 11400000,
+      "monthly_revenue": 2800000,
+      "net_profit": 720000,
+      "burn_rate": 1120000,
+      "recorded_date": "2026-06-01",
+      "created_at": "2026-11-25T11:31:19.282Z"
+    },
+    {
+      "id": "s-102",
+      "org_id": "11111111-1111-4111-8111-111111111101",
+      "liquidity": 12100000,
+      "monthly_revenue": 2950000,
+      "net_profit": 790000,
+      "burn_rate": 1140000,
+      "recorded_date": "2026-07-01",
+      "created_at": "2026-11-25T11:31:19.282Z"
+    },
+    {
+      "id": "s-103",
+      "org_id": "11111111-1111-4111-8111-111111111101",
+      "liquidity": 12750000,
+      "monthly_revenue": 3100000,
+      "net_profit": 840000,
+      "burn_rate": 1180000,
+      "recorded_date": "2026-08-01",
+      "created_at": "2026-11-25T11:31:19.282Z"
+    },
+    {
+      "id": "s-104",
+      "org_id": "11111111-1111-4111-8111-111111111101",
+      "liquidity": 13400000,
+      "monthly_revenue": 3250000,
+      "net_profit": 905000,
+      "burn_rate": 1160000,
+      "recorded_date": "2026-09-01",
+      "created_at": "2026-11-25T11:31:19.282Z"
+    },
+    {
+      "id": "s-105",
+      "org_id": "11111111-1111-4111-8111-111111111101",
+      "liquidity": 14120000,
+      "monthly_revenue": 3340000,
+      "net_profit": 940000,
+      "burn_rate": 1170000,
+      "recorded_date": "2026-10-01",
+      "created_at": "2026-11-25T11:31:19.282Z"
+    },
+    {
+      "id": "s-106",
+      "org_id": "11111111-1111-4111-8111-111111111101",
+      "liquidity": 14850000,
+      "monthly_revenue": 3420000,
+      "net_profit": 980000,
+      "burn_rate": 1150000,
+      "recorded_date": "2026-11-01",
+      "created_at": "2026-11-25T11:31:19.282Z"
+    },
+    {
+      "id": "s-201",
+      "org_id": "22222222-2222-4222-8222-222222222202",
+      "liquidity": 244000000,
+      "monthly_revenue": 55000000,
+      "net_profit": 11200000,
+      "burn_rate": 31000000,
+      "recorded_date": "2026-09-01",
+      "created_at": "2026-11-25T11:31:19.282Z"
+    },
+    {
+      "id": "s-202",
+      "org_id": "22222222-2222-4222-8222-222222222202",
+      "liquidity": 264000000,
+      "monthly_revenue": 60000000,
+      "net_profit": 12900000,
+      "burn_rate": 31200000,
+      "recorded_date": "2026-10-01",
+      "created_at": "2026-11-25T11:31:19.282Z"
+    },
+    {
+      "id": "s-203",
+      "org_id": "22222222-2222-4222-8222-222222222202",
+      "liquidity": 285000000,
+      "monthly_revenue": 64000000,
+      "net_profit": 14200000,
+      "burn_rate": 31500000,
+      "recorded_date": "2026-11-01",
+      "created_at": "2026-11-25T11:31:19.282Z"
+    },
+    {
+      "id": "s-301",
+      "org_id": "33333333-3333-4333-8333-333333333303",
+      "liquidity": 3640000,
+      "monthly_revenue": 990000,
+      "net_profit": 155000,
+      "burn_rate": 635000,
+      "recorded_date": "2026-09-01",
+      "created_at": "2026-11-25T11:31:19.282Z"
+    },
+    {
+      "id": "s-302",
+      "org_id": "33333333-3333-4333-8333-333333333303",
+      "liquidity": 3920000,
+      "monthly_revenue": 1110000,
+      "net_profit": 192000,
+      "burn_rate": 645000,
+      "recorded_date": "2026-10-01",
+      "created_at": "2026-11-25T11:31:19.282Z"
+    },
+    {
+      "id": "s-303",
+      "org_id": "33333333-3333-4333-8333-333333333303",
+      "liquidity": 4200000,
+      "monthly_revenue": 1180000,
+      "net_profit": 215000,
+      "burn_rate": 640000,
+      "recorded_date": "2026-11-01",
+      "created_at": "2026-11-25T11:31:19.282Z"
+    }
+  ],
+  "ai_consultations": [
+    {
+      "id": "con-1",
+      "org_id": "11111111-1111-4111-8111-111111111101",
+      "prompt": "Evaluate current treasury buffer before Q1 expansion.",
+      "directive": "1. Lock 40% of liquid reserves (SAR 5.94M) into 90-day sovereign yield instruments while preserving a 12.9-month operational runway.\n2. Maintain monthly burn below SAR 1.18M as revenue compounds at 4.1% MoM across the last 3 snapshots.\n3. Fast-track high-margin Riyadh enterprise contracts to cross SAR 3.8M monthly revenue.",
+      "engine": "Sovereign Brief",
+      "created_at": "2026-11-25T11:31:19.282Z"
+    },
+    {
+      "id": "con-2",
+      "org_id": "33333333-3333-4333-8333-333333333303",
+      "prompt": "Assess fleet expansion readiness for Q1.",
+      "directive": "1. Preserve at least USD 3.8M liquidity floor (5.9 months runway) before committing to new fleet leases.\n2. Target 8% reduction in fuel & corridor burn from USD 640K toward USD 588K.\n3. Structure milestone-backed enterprise freight SLAs to accelerate net profit above USD 260K/mo.",
+      "engine": "Sovereign Brief",
+      "created_at": "2026-11-25T11:31:19.282Z"
+    }
+  ],
+  "hr_candidates": [
+    {
+      "id": "cand-1",
+      "org_id": "11111111-1111-4111-8111-111111111101",
+      "job_title": "VP of Finance & Treasury",
+      "candidate_name": "Nadia Al-Mansour",
+      "match_score": 94,
+      "summary": "12 years leading GCC holding-group liquidity restructuring, IFRS reporting, and M&A capital allocation.",
+      "whatsapp_invite": "Hello Nadia, following our executive review of your profile for VP of Finance & Treasury at Sovereign Capital Holdings, we invite you to a confidential 20-minute CEO briefing. Please share your preferred slot.",
+      "created_at": "2026-11-25T11:31:19.282Z"
+    },
+    {
+      "id": "cand-2",
+      "org_id": "33333333-3333-4333-8333-333333333303",
+      "job_title": "Director of MENA Logistics",
+      "candidate_name": "Karim Benali",
+      "match_score": 89,
+      "summary": "9 years scaling cross-border freight hubs across Jeddah, Dubai, and Algiers with 18% route margin improvement.",
+      "whatsapp_invite": "Hello Karim, Horizon Logistics MENA reviewed your profile for Director of MENA Logistics and would like to schedule an executive interview this week.",
+      "created_at": "2026-11-25T11:31:19.282Z"
+    }
+  ],
+  "magic_tokens": []
+}

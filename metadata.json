@@ -1,0 +1,6 @@
+{
+  "name": "CEO-PULSE SOVEREIGN",
+  "description": "Multi-tenant Executive Operating System & AI Copilot for financial command, 5-second strategic decisions, and automated HR screening.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
