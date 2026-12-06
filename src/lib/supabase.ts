@@ -1,6 +1,6 @@
 import { createClient, SupabaseClient } from '@supabase/supabase-js';
 
-export const DEFAULT_SUPABASE_URL = 'https://supabase.co';
+export const DEFAULT_SUPABASE_URL = 'https://agybiwypdejnmwdhpiqr.supabase.co';
 export const DEFAULT_SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFneWJpd3lwZGVqbm13ZGhwaXFyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYwMzE5NTUsImV4cCI6MjExMTYwNzk1NX0.eGC8nu5suqrPOZDES-svPX0ESUaeTfLfc0P_otmP_SU';
 export const SUPPORT_EMAIL = 'aminaseba534@gmail.com';
 
