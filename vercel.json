@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": "https://onrender.com"
+      "destination": "https://ceo-pulse.onrender.com/api/$1"
     }
   ]
 }
