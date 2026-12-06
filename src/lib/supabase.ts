@@ -1,8 +1,9 @@
 import { createClient, SupabaseClient } from '@supabase/supabase-js';
 
-export const DEFAULT_SUPABASE_URL = 'https://agybiwypdejnmwdhpiqr.supabase.co';
-export const DEFAULT_SUPABASE_ANON_KEY = 'sb_publishable_lhdFY816Ccai858-mgXS9A_wWMPasac';
-export const SUPPORT_EMAIL = 'support@ceopulse.app';
+export const DEFAULT_SUPABASE_URL = 'https://supabase.co';
+export const DEFAULT_SUPABASE_ANON_KEY = 'ضعي_هنا_مفتاح_Supabase_الطويل_الذي_يبدأ_بـ_eyJ';
+export const SUPPORT_EMAIL = 'ضعي_هنا_بريدك_الإلكتروني_الرئيسي';
+
 
 function readViteEnv(
   key: 'VITE_SUPABASE_URL' | 'VITE_SUPABASE_ANON_KEY' | 'VITE_SUPER_ADMIN_EMAIL'
